@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GigScout – Subscribe</title>
+<meta name="robots" content="noindex">
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src='https://connect.facebook.net/en_US/fbevents.js';s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script');
+fbq('init','1108248042070930');
+fbq('track','PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=1108248042070930&ev=PageView&noscript=1"></noscript>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;background:#0f1117;color:#fff;min-height:100vh;display:flex;align-items:center;justify-content:center;text-align:center;padding:24px}
+.wrap{max-width:360px}
+.logo{font-size:1.5rem;font-weight:700;margin-bottom:8px}
+p{color:#a0aab4;font-size:.95rem;margin-bottom:24px}
+.spinner{width:36px;height:36px;border:3px solid rgba(255,255,255,.15);border-top-color:#fff;border-radius:50%;animation:spin .7s linear infinite;margin:0 auto 20px}
+@keyframes spin{to{transform:rotate(360deg)}}
+a{color:#4f8ef7;text-decoration:none;font-size:.85rem}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="logo">GigScout</div>
+  <p>Taking you to checkout…</p>
+  <div class="spinner"></div>
+  <a id="manual" href="https://paystack.com/pay/nkloecsl55">Click here if not redirected</a>
+</div>
+<script>
+fbq('track','InitiateCheckout',{value:10000,currency:'NGN',content_name:'GigScout'});
+var dest = 'https://paystack.com/pay/nkloecsl55';
+// Pass through any ?ref= param the bot appended so the page opens pre-filled
+var qs = window.location.search;
+if (qs) dest += qs;
+document.getElementById('manual').href = dest;
+setTimeout(function(){ window.location.replace(dest); }, 350);
+</script>
+</body>
+</html>
