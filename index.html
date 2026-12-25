@@ -90,7 +90,7 @@ window.GIGSCOUT_PROMOS = {
   WEB_PORT is set, and this page's origin must be in WEB_ALLOW_ORIGIN.
   Leave it empty and the popup falls back to the real alert feed below.
 -->
-<script>window.GIGSCOUT_API = '';</script>
+<script>window.GIGSCOUT_API = 'https://api.gigscout.online';</script>
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -683,7 +683,7 @@ footer{padding:32px 0 120px;text-align:center;font-family:var(--f-mono);font-siz
 
   <div class="stats" data-rise style="--d:.4s">
     <div class="stat"><div class="stat-n" data-count="24">0</div><div class="stat-l">Hours a day<br>scanning</div></div>
-    <div class="stat"><div class="stat-n" data-count="94" data-suffix="/100">0</div><div class="stat-l">Average<br>confidence</div></div>
+    <div class="stat"><div class="stat-n" data-count="75" data-suffix="/100">0</div><div class="stat-l">Average<br>confidence</div></div>
     <div class="stat"><div class="stat-n" data-count="0" data-literal="₦0">₦0</div><div class="stat-l">Connects<br>spent</div></div>
     <div class="stat"><div class="stat-n" data-count="0" data-literal="0%">0%</div><div class="stat-l">Commission<br>taken</div></div>
   </div>
@@ -692,47 +692,53 @@ footer{padding:32px 0 120px;text-align:center;font-family:var(--f-mono);font-siz
 <!-- ============ TICKER ============ -->
 <section class="panel panel-tint">
   <p class="eyebrow" data-rise>Live feed</p>
-  <h2 data-rise style="--d:.06s;font-size:clamp(1.4rem,3vw,1.9rem)">What landed in the last 24 hours.</h2>
+  <h2 data-rise id="tick-h2" style="--d:.06s;font-size:clamp(1.4rem,3vw,1.9rem)">What the scanner has been finding.</h2>
   <div class="ticker" data-rise style="--d:.12s;margin-top:22px">
-    <div class="ticker-head"><span class="dot"></span> Real alerts, real timestamps</div>
+    <div class="ticker-head"><span class="dot"></span> <span id="tick-head">Real alerts</span></div>
     <div class="ticker-body">
-      <div class="ticker-track">
-        <div class="trow"><span class="t">18m</span><span class="n"><b>Canvas Media</b> · Freelance Tech Video Editor, Reels, Shorts, YouTube · 96/100</span></div>
-        <div class="trow"><span class="t">1h</span><span class="n"><b>Freelance creative video editor</b> · coaching institute, WhatsApp in post</span></div>
-        <div class="trow"><span class="t">25m</span><span class="n"><b>Yellowspark Studio</b> · contract web and marketing · 95/100</span></div>
-        <div class="trow"><span class="t">2h</span><span class="n"><b>WE'RE HIRING: Video Editors</b> · remote creative team · 98/100</span></div>
-        <div class="trow"><span class="t">21m</span><span class="n"><b>Full Stack Developer</b> · paid, real-time projects · 91/100</span></div>
-        <div class="trow"><span class="t">3h</span><span class="n"><b>Podcast video editor</b> · ₹1K to 1.5K per video, email in post</span></div>
-        <div class="trow"><span class="t">56m</span><span class="n"><b>Social Media Manager</b> · remote, full-time, Nigeria · 96/100</span></div>
-        <div class="trow"><span class="t">46m</span><span class="n"><b>WordPress Developer</b> · remote, ₹12L, recruiter posting direct</span></div>
-        <div class="trow"><span class="t">29m</span><span class="n"><b>Food writer for SavorNation</b> · exec editor posting herself · 98/100</span></div>
-        <div class="trow"><span class="t">1h</span><span class="n"><b>Mahaz Web</b> · hiring 30 video editors, founder posting himself</span></div>
-        <div class="trow"><span class="t">31m</span><span class="n"><b>Web Developer, 99x Automation</b> · React, WordPress, Webflow · 97/100</span></div>
-        <div class="trow"><span class="t">17h</span><span class="n"><b>Webflow and WordPress dev</b> · agency, Figma to production · 98/100</span></div>
-        <div class="trow"><span class="t">1h</span><span class="n"><b>Social Media Manager, Minnesota Wild</b> · TikTok director hiring directly · 97/100</span></div>
-        <div class="trow"><span class="t">5h</span><span class="n"><b>Graphic Designer, CyberSecurity startup</b> · landing pages, Figma, remote · 95/100</span></div>
-        <div class="trow"><span class="t">27m</span><span class="n"><b>Short-Drama Video Editor</b> · vertical content, sound design focus · 97/100</span></div>
-        <div class="trow"><span class="t">3h</span><span class="n"><b>Web Consultant, Business Toolkit®</b> · full-time remote · 96/100</span></div>
-        <div class="trow"><span class="t">1h</span><span class="n"><b>Video Editor, WiDEYE</b> · Meta ads, outdoor lifestyle, remote · 93/100</span></div>
-        <div class="trow"><span class="t">5h</span><span class="n"><b>Senior Fund Accountant</b> · Private Equity firm, South Florida · 91/100</span></div>
-        <div class="trow"><span class="t">18m</span><span class="n"><b>Canvas Media</b> · Freelance Tech Video Editor, Reels, Shorts, YouTube · 96/100</span></div>
-        <div class="trow"><span class="t">1h</span><span class="n"><b>Freelance creative video editor</b> · coaching institute, WhatsApp in post</span></div>
-        <div class="trow"><span class="t">25m</span><span class="n"><b>Yellowspark Studio</b> · contract web and marketing · 95/100</span></div>
-        <div class="trow"><span class="t">2h</span><span class="n"><b>WE'RE HIRING: Video Editors</b> · remote creative team · 98/100</span></div>
-        <div class="trow"><span class="t">21m</span><span class="n"><b>Full Stack Developer</b> · paid, real-time projects · 91/100</span></div>
-        <div class="trow"><span class="t">3h</span><span class="n"><b>Podcast video editor</b> · ₹1K to 1.5K per video, email in post</span></div>
-        <div class="trow"><span class="t">56m</span><span class="n"><b>Social Media Manager</b> · remote, full-time, Nigeria · 96/100</span></div>
-        <div class="trow"><span class="t">46m</span><span class="n"><b>WordPress Developer</b> · remote, ₹12L, recruiter posting direct</span></div>
-        <div class="trow"><span class="t">29m</span><span class="n"><b>Food writer for SavorNation</b> · exec editor posting herself · 98/100</span></div>
-        <div class="trow"><span class="t">1h</span><span class="n"><b>Mahaz Web</b> · hiring 30 video editors, founder posting himself</span></div>
-        <div class="trow"><span class="t">31m</span><span class="n"><b>Web Developer, 99x Automation</b> · React, WordPress, Webflow · 97/100</span></div>
-        <div class="trow"><span class="t">17h</span><span class="n"><b>Webflow and WordPress dev</b> · agency, Figma to production · 98/100</span></div>
-        <div class="trow"><span class="t">1h</span><span class="n"><b>Social Media Manager, Minnesota Wild</b> · TikTok director hiring directly · 97/100</span></div>
-        <div class="trow"><span class="t">5h</span><span class="n"><b>Graphic Designer, CyberSecurity startup</b> · landing pages, Figma, remote · 95/100</span></div>
-        <div class="trow"><span class="t">27m</span><span class="n"><b>Short-Drama Video Editor</b> · vertical content, sound design focus · 97/100</span></div>
-        <div class="trow"><span class="t">3h</span><span class="n"><b>Web Consultant, Business Toolkit®</b> · full-time remote · 96/100</span></div>
-        <div class="trow"><span class="t">1h</span><span class="n"><b>Video Editor, WiDEYE</b> · Meta ads, outdoor lifestyle, remote · 93/100</span></div>
-        <div class="trow"><span class="t">5h</span><span class="n"><b>Senior Fund Accountant</b> · Private Equity firm, South Florida · 91/100</span></div>
+      <div class="ticker-track" id="tick">
+        <!--
+          No times on these rows on purpose. They are real alerts, but they are
+          baked into the page, so any "18m" here would still read 18m a year
+          from now. fillTicker() replaces the whole track with live rows, times
+          included, as soon as the bot's feed answers.
+        -->
+        <div class="trow"><span class="t"></span><span class="n"><b>Canvas Media</b> · Freelance Tech Video Editor, Reels, Shorts, YouTube · 96/100</span></div>
+        <div class="trow"><span class="t"></span><span class="n"><b>Freelance creative video editor</b> · coaching institute, WhatsApp in post</span></div>
+        <div class="trow"><span class="t"></span><span class="n"><b>Yellowspark Studio</b> · contract web and marketing · 95/100</span></div>
+        <div class="trow"><span class="t"></span><span class="n"><b>WE'RE HIRING: Video Editors</b> · remote creative team · 98/100</span></div>
+        <div class="trow"><span class="t"></span><span class="n"><b>Full Stack Developer</b> · paid, real-time projects · 91/100</span></div>
+        <div class="trow"><span class="t"></span><span class="n"><b>Podcast video editor</b> · ₹1K to 1.5K per video, email in post</span></div>
+        <div class="trow"><span class="t"></span><span class="n"><b>Social Media Manager</b> · remote, full-time, Nigeria · 96/100</span></div>
+        <div class="trow"><span class="t"></span><span class="n"><b>WordPress Developer</b> · remote, ₹12L, recruiter posting direct</span></div>
+        <div class="trow"><span class="t"></span><span class="n"><b>Food writer for SavorNation</b> · exec editor posting herself · 98/100</span></div>
+        <div class="trow"><span class="t"></span><span class="n"><b>Mahaz Web</b> · hiring 30 video editors, founder posting himself</span></div>
+        <div class="trow"><span class="t"></span><span class="n"><b>Web Developer, 99x Automation</b> · React, WordPress, Webflow · 97/100</span></div>
+        <div class="trow"><span class="t"></span><span class="n"><b>Webflow and WordPress dev</b> · agency, Figma to production · 98/100</span></div>
+        <div class="trow"><span class="t"></span><span class="n"><b>Social Media Manager, Minnesota Wild</b> · TikTok director hiring directly · 97/100</span></div>
+        <div class="trow"><span class="t"></span><span class="n"><b>Graphic Designer, CyberSecurity startup</b> · landing pages, Figma, remote · 95/100</span></div>
+        <div class="trow"><span class="t"></span><span class="n"><b>Short-Drama Video Editor</b> · vertical content, sound design focus · 97/100</span></div>
+        <div class="trow"><span class="t"></span><span class="n"><b>Web Consultant, Business Toolkit®</b> · full-time remote · 96/100</span></div>
+        <div class="trow"><span class="t"></span><span class="n"><b>Video Editor, WiDEYE</b> · Meta ads, outdoor lifestyle, remote · 93/100</span></div>
+        <div class="trow"><span class="t"></span><span class="n"><b>Senior Fund Accountant</b> · Private Equity firm, South Florida · 91/100</span></div>
+        <div class="trow"><span class="t"></span><span class="n"><b>Canvas Media</b> · Freelance Tech Video Editor, Reels, Shorts, YouTube · 96/100</span></div>
+        <div class="trow"><span class="t"></span><span class="n"><b>Freelance creative video editor</b> · coaching institute, WhatsApp in post</span></div>
+        <div class="trow"><span class="t"></span><span class="n"><b>Yellowspark Studio</b> · contract web and marketing · 95/100</span></div>
+        <div class="trow"><span class="t"></span><span class="n"><b>WE'RE HIRING: Video Editors</b> · remote creative team · 98/100</span></div>
+        <div class="trow"><span class="t"></span><span class="n"><b>Full Stack Developer</b> · paid, real-time projects · 91/100</span></div>
+        <div class="trow"><span class="t"></span><span class="n"><b>Podcast video editor</b> · ₹1K to 1.5K per video, email in post</span></div>
+        <div class="trow"><span class="t"></span><span class="n"><b>Social Media Manager</b> · remote, full-time, Nigeria · 96/100</span></div>
+        <div class="trow"><span class="t"></span><span class="n"><b>WordPress Developer</b> · remote, ₹12L, recruiter posting direct</span></div>
+        <div class="trow"><span class="t"></span><span class="n"><b>Food writer for SavorNation</b> · exec editor posting herself · 98/100</span></div>
+        <div class="trow"><span class="t"></span><span class="n"><b>Mahaz Web</b> · hiring 30 video editors, founder posting himself</span></div>
+        <div class="trow"><span class="t"></span><span class="n"><b>Web Developer, 99x Automation</b> · React, WordPress, Webflow · 97/100</span></div>
+        <div class="trow"><span class="t"></span><span class="n"><b>Webflow and WordPress dev</b> · agency, Figma to production · 98/100</span></div>
+        <div class="trow"><span class="t"></span><span class="n"><b>Social Media Manager, Minnesota Wild</b> · TikTok director hiring directly · 97/100</span></div>
+        <div class="trow"><span class="t"></span><span class="n"><b>Graphic Designer, CyberSecurity startup</b> · landing pages, Figma, remote · 95/100</span></div>
+        <div class="trow"><span class="t"></span><span class="n"><b>Short-Drama Video Editor</b> · vertical content, sound design focus · 97/100</span></div>
+        <div class="trow"><span class="t"></span><span class="n"><b>Web Consultant, Business Toolkit®</b> · full-time remote · 96/100</span></div>
+        <div class="trow"><span class="t"></span><span class="n"><b>Video Editor, WiDEYE</b> · Meta ads, outdoor lifestyle, remote · 93/100</span></div>
+        <div class="trow"><span class="t"></span><span class="n"><b>Senior Fund Accountant</b> · Private Equity firm, South Florida · 91/100</span></div>
       </div>
     </div>
   </div>
@@ -1538,17 +1544,21 @@ footer{padding:32px 0 120px;text-align:center;font-family:var(--f-mono);font-siz
   var popT = document.getElementById('pop-t');
   var popS = document.getElementById('pop-s');
 
+  // Real alerts that really went out, but with no claim about when: these are
+  // baked into the page, so a "sent 18 minutes ago" here would still say
+  // 18 minutes in a year's time. Live timing comes from the API feed below,
+  // which is the only place that can tell the truth about it.
   var FALLBACK = [
-    ['Freelance Tech Video Editor at Canvas Media', 'Alert sent 18 minutes ago · 96/100'],
-    ['Social Media Manager, Minnesota Wild', 'Alert sent 1 hour ago · 97/100'],
-    ['Food writer for SavorNation, BestReviews', 'Alert sent 29 minutes ago · 98/100'],
-    ['Web Developer at 99x Automation', 'Alert sent 31 minutes ago · 97/100'],
-    ['Graphic Designer, CyberSecurity startup', 'Alert sent 5 hours ago · 95/100'],
-    ['Short-Drama Video Editor, sound design', 'Alert sent 27 minutes ago · 97/100'],
-    ['Social Media Manager, ₦300k to ₦500k', 'Alert sent 25 minutes ago · 98/100'],
-    ['Video Editor at WiDEYE, Meta ads', 'Alert sent 1 hour ago · 93/100'],
-    ['Senior Fund Accountant, Private Equity', 'Alert sent 5 hours ago · 91/100'],
-    ['Web Consultant, Business Toolkit®', 'Alert sent 3 hours ago · 96/100']
+    ['Freelance Tech Video Editor at Canvas Media', 'Real alert · scored 96/100'],
+    ['Social Media Manager, Minnesota Wild', 'Real alert · scored 97/100'],
+    ['Food writer for SavorNation, BestReviews', 'Real alert · scored 98/100'],
+    ['Web Developer at 99x Automation', 'Real alert · scored 97/100'],
+    ['Graphic Designer, CyberSecurity startup', 'Real alert · scored 95/100'],
+    ['Short-Drama Video Editor, sound design', 'Real alert · scored 97/100'],
+    ['Social Media Manager, ₦300k to ₦500k', 'Real alert · scored 98/100'],
+    ['Video Editor at WiDEYE, Meta ads', 'Real alert · scored 93/100'],
+    ['Senior Fund Accountant, Private Equity', 'Real alert · scored 91/100'],
+    ['Web Consultant, Business Toolkit®', 'Real alert · scored 96/100']
   ];
 
   // SQLite hands back "YYYY-MM-DD HH:MM:SS" in UTC with no zone marker, which
@@ -1568,6 +1578,60 @@ footer{padding:32px 0 120px;text-align:center;font-family:var(--f-mono);font-siz
     if (hrs < 24) return hrs === 1 ? 'an hour ago' : hrs + ' hours ago';
     var days = Math.round(hrs / 24);
     return days === 1 ? 'yesterday' : days + ' days ago';
+  };
+
+  // Column-width form for the scrolling ticker: 18m, 2h, 3d.
+  var agoShort = function (stamp) {
+    var t = parseUtc(stamp);
+    if (t === null) return '';
+    var mins = Math.round((Date.now() - t) / 60000);
+    if (mins < 60) return Math.max(mins, 1) + 'm';
+    var hrs = Math.round(mins / 60);
+    if (hrs < 24) return hrs + 'h';
+    return Math.round(hrs / 24) + 'd';
+  };
+
+  // Swap the ticker's baked-in rows for the live ones.
+  //
+  // Built with textContent throughout: every string here began as somebody
+  // else's LinkedIn post, so none of it may ever be parsed as markup.
+  var fillTicker = function (rows, counts) {
+    var track = document.getElementById('tick');
+    if (!track || rows.length === 0) return;
+
+    // Only claim a 24-hour window once there is a real 24-hour number.
+    if (counts && counts.day > 0) {
+      var h2 = document.getElementById('tick-h2');
+      if (h2) h2.textContent = counts.day + ' alerts landed in the last 24 hours.';
+    }
+
+    var row = function (a) {
+      var el = document.createElement('div');
+      el.className = 'trow';
+      var t = document.createElement('span');
+      t.className = 't';
+      t.textContent = agoShort(a.sentAt);
+      var n = document.createElement('span');
+      n.className = 'n';
+      var b = document.createElement('b');
+      b.textContent = a.ask;
+      n.appendChild(b);
+      var tail = [];
+      if (a.source) tail.push(a.source === 'twitter' ? 'X' : 'LinkedIn');
+      if (a.score) tail.push(a.score + '/100');
+      if (tail.length) n.appendChild(document.createTextNode(' · ' + tail.join(' · ')));
+      el.appendChild(t);
+      el.appendChild(n);
+      return el;
+    };
+
+    track.textContent = '';
+    // Twice through, because the scroll animation loops on a doubled track.
+    for (var pass = 0; pass < 2; pass++) {
+      for (var i = 0; i < rows.length; i++) track.appendChild(row(rows[i]));
+    }
+    var head = document.getElementById('tick-head');
+    if (head) head.textContent = 'Real alerts, real timestamps';
   };
 
   var start = function (feed) {
@@ -1600,20 +1664,41 @@ footer{padding:32px 0 120px;text-align:center;font-family:var(--f-mono);font-siz
     };
     setTimeout(function () { use(FALLBACK); }, 4000);
 
-    fetch(api + '/api/signups', { mode: 'cors', credentials: 'omit' })
-      .then(function (r) { return r.ok ? r.json() : Promise.reject(r.status); })
+    // Alerts first, signups second. Alerts prove the engine is running now,
+    // which is the question a visitor is actually asking; signups only prove
+    // somebody bought once. Whichever answers, the times in it are real.
+    var json = function (path) {
+      return fetch(api + path, { mode: 'cors', credentials: 'omit' })
+        .then(function (r) { return r.ok ? r.json() : Promise.reject(r.status); });
+    };
+
+    json('/api/activity')
       .then(function (data) {
-        var rows = (data && data.signups) || [];
-        if (rows.length === 0) return use(FALLBACK);
-        use(rows.map(function (s) {
-          var where = s.country ? ' in ' + s.country : '';
-          return [
-            'Someone doing ' + s.trade + where + ' just joined',
-            'Subscribed ' + ago(s.joinedAt)
-          ];
+        var rows = (data && data.alerts) || [];
+        if (rows.length === 0) return Promise.reject('empty');
+        fillTicker(rows, data && data.counts);
+        use(rows.map(function (a) {
+          var bits = ['Alert sent ' + ago(a.sentAt)];
+          if (a.source) bits.push(a.source === 'twitter' ? 'X' : 'LinkedIn');
+          if (a.score) bits.push('scored ' + a.score + '/100');
+          return [a.ask, bits.join(' · ')];
         }));
       })
-      .catch(function () { use(FALLBACK); });
+      .catch(function () {
+        return json('/api/signups')
+          .then(function (data) {
+            var rows = (data && data.signups) || [];
+            if (rows.length === 0) return use(FALLBACK);
+            use(rows.map(function (s) {
+              var where = s.country ? ' in ' + s.country : '';
+              return [
+                'Someone doing ' + s.trade + where + ' just joined',
+                'Subscribed ' + ago(s.joinedAt)
+              ];
+            }));
+          })
+          .catch(function () { use(FALLBACK); });
+      });
   }
 })();
 </script>
